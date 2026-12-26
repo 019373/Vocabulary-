@@ -1,0 +1,15 @@
+LEXÈME – sauvegarde personnelle (version 11)
+4 006 mots et expressions, dont 3 638 entrées générales et 368 régionales jouables.
+
+Les fichiers de l'application se trouvent à la racine de cette archive.
+Pour jouer sur un ordinateur : décompresser l’archive puis ouvrir index.html dans un navigateur. Pour un fonctionnement plus fiable, utiliser un serveur local : depuis le dossier, lancer python3 -m http.server 8000 puis ouvrir http://localhost:8000.
+
+Pour GitHub Pages :
+1. Créer un dépôt sur github.com.
+2. Décompresser puis importer le contenu du dossier (index.html doit être à la racine).
+3. Dans Settings > Pages, sélectionner Deploy from a branch, main et / (root).
+4. Ouvrir l’adresse publiée puis ajouter l’application à l’écran d’accueil depuis Safari.
+Un dépôt public avec GitHub Pages rend les fichiers et le site accessibles à tous. Ne pas publier si on souhaite garder le code et le contenu privés.
+
+Les données de progression ne sont pas dans cette archive. Depuis Lexème, exporter la progression dans Profil puis l’importer dans la nouvelle copie.
+Cette version n'inclut pas de service worker hors connexion. L'installation iOS depuis un site hébergé nécessite une connexion Internet.
